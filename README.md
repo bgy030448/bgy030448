@@ -1,23 +1,25 @@
+<p align="right"><a href="https://github.com/bgy030448"><img src="./assets/v3/lang/en-on.png" alt="English (current)" width="112"/></a><a href="./README.ko.md"><img src="./assets/v3/lang/ko-off.png" alt="한국어로 보기" width="112"/></a></p>
+
 <p align="center">
-  <img src="./assets/v2/doc-info.png" alt="화면설계서 문서 정보: 화면 ID PF-001, 화면명 GitHub 프로필, 작성자 백가연, 버전 v1.0, 작성일 2026.12.12" width="100%" align="top"/>
+  <img src="./assets/v3/en/doc-info.png" alt="Screen spec header: Screen ID PF-001, screen name GitHub profile, author Gayeon Baek, version v1.0, date 2026.12.12" width="100%" align="top"/>
 </p>
 
 <p align="center">
-  <img src="./assets/v2/sheet-01.png" alt="1 소개: 백가연. 개발을 이해하고 사용자 경험을 설계하는 서비스 기획자 백가연입니다." width="100%" align="top"/>
-  <img src="./assets/v2/sheet-02.png" alt="2 일하는 순서: 문제 정의, 서비스 설계, 구현·검증" width="100%" align="top"/>
-  <img src="./assets/v2/sheet-03.png" alt="3 프로젝트 목록: 팀 프로젝트는 최신순, 개인 프로젝트는 그 아래. 행을 누르면 저장소로 이동합니다." width="100%" align="top"/>
-  <a href="https://github.com/axioe/MEALFIT_DL_LLM"><img src="./assets/v2/row-01.png" alt="MealFit: AI 식단·운동 관리 서비스, 2026.11부터 진행 중, 6인, PM" width="100%" align="top"/></a>
-  <a href="https://github.com/bgy030448/project_mindot"><img src="./assets/v2/row-02.png" alt="Mindot: AI 감정 기록 서비스, 2026.08–09, 3인" width="100%" align="top"/></a>
-  <a href="https://github.com/jongshh/reminder"><img src="./assets/v2/row-03.png" alt="Questlog: 회복 중심 루틴 서비스, 2026.07–08, 3인" width="100%" align="top"/></a>
-  <a href="https://github.com/bgy030448/project_linkus"><img src="./assets/v2/row-04.png" alt="LinkUs: 위치 기반 SNS, 2026.06–07, 5인" width="100%" align="top"/></a>
-  <img src="./assets/v2/sheet-03b.png" alt="개인 프로젝트" width="100%" align="top"/>
-  <a href="https://github.com/bgy030448/reelmate"><img src="./assets/v2/row-05.png" alt="ReelMate: 릴스 초안 편집툴, 2026.11, 개인 프로젝트" width="100%" align="top"/></a>
-  <a href="https://github.com/bgy030448/ko-summary"><img src="./assets/v2/row-06.png" alt="BriefLens: 딥러닝 기반 한국어 요약 서비스, 2026.11, 개인 프로젝트" width="100%" align="top"/></a>
-  <a href="https://github.com/bgy030448/crowdfunding-navigator"><img src="./assets/v2/row-07.png" alt="모금나침반: 머신러닝 기반 펀딩 계획 분석 서비스, 2026.10, 개인 프로젝트" width="100%" align="top"/></a>
-  <a href="mailto:bgy030448@naver.com"><img src="./assets/v2/sheet-04.png" alt="4 연락: 메일 보내기, bgy030448@naver.com" width="100%" align="top"/></a>
-  <a href="https://cotton-vein-6f3.notion.site/416807266361817a956ce199adb6c628"><img src="./assets/v2/sheet-05.png" alt="5 포트폴리오: 노션 포트폴리오 보기" width="100%" align="top"/></a>
+  <img src="./assets/v3/en/sheet-01.png" alt="1 About: Gayeon Baek, a service planner who understands development and designs the user experience." width="100%" align="top"/>
+  <img src="./assets/v3/en/sheet-02.png" alt="2 How I work: define the problem, design the service, build and verify" width="100%" align="top"/>
+  <img src="./assets/v3/en/sheet-03.png" alt="3 Projects: team projects first, newest at the top. Click a row to open its repository." width="100%" align="top"/>
+  <a href="https://github.com/axioe/MEALFIT_DL_LLM"><img src="./assets/v3/en/row-01.png" alt="MealFit: AI diet and workout management service, 2026.11 to now, team of 6, PM" width="100%" align="top"/></a>
+  <a href="https://github.com/bgy030448/project_mindot"><img src="./assets/v3/en/row-02.png" alt="Mindot: AI emotion journaling service, 2026.08–09, team of 3" width="100%" align="top"/></a>
+  <a href="https://github.com/jongshh/reminder"><img src="./assets/v3/en/row-03.png" alt="Questlog: recovery-focused routine service, 2026.07–08, team of 3" width="100%" align="top"/></a>
+  <a href="https://github.com/bgy030448/project_linkus"><img src="./assets/v3/en/row-04.png" alt="LinkUs: location-based social network, 2026.06–07, team of 5" width="100%" align="top"/></a>
+  <img src="./assets/v3/en/sheet-03b.png" alt="Personal projects" width="100%" align="top"/>
+  <a href="https://github.com/bgy030448/reelmate"><img src="./assets/v3/en/row-05.png" alt="ReelMate: draft editor for short-form reels, 2026.11, solo" width="100%" align="top"/></a>
+  <a href="https://github.com/bgy030448/ko-summary"><img src="./assets/v3/en/row-06.png" alt="BriefLens: deep learning Korean summarizer, 2026.11, solo" width="100%" align="top"/></a>
+  <a href="https://github.com/bgy030448/crowdfunding-navigator"><img src="./assets/v3/en/row-07.png" alt="Crowdfunding Navigator: ML-based crowdfunding plan analysis, 2026.10, solo" width="100%" align="top"/></a>
+  <a href="mailto:bgy030448@naver.com"><img src="./assets/v3/en/sheet-04.png" alt="4 Contact: send email to bgy030448@naver.com" width="100%" align="top"/></a>
+  <a href="https://cotton-vein-6f3.notion.site/416807266361817a956ce199adb6c628"><img src="./assets/v3/en/sheet-05.png" alt="5 Portfolio: view the Notion portfolio" width="100%" align="top"/></a>
 </p>
 
 <p align="center">
-  <img src="./assets/v2/history.png" alt="변경 이력: 융합전시(2025.06), 연합 전시(2025.07), 서울예술대학교 문예창작학과 졸업(2026.02), AI 웹솔루션 개발자 과정(2026.03), SNS 채널 운영(2026.04), LinkUs(2026.06), Questlog(2026.07), Mindot(2026.08), MealFit(2026.11), 서비스 기획자 지원(2026.12). 역량과 도구: PRD·IA, 사용자 흐름 설계, Figma, Framer, Notion, Slack, GitHub, React, JavaScript, Python, PostgreSQL, MySQL, LLM, RAG, LangChain. 자격: GAIQ, 정보처리산업기사 필기 합격, ITQ 엑셀 A등급" width="100%" align="top"/>
+  <img src="./assets/v3/en/history.png" alt="Revision history from the 2025 exhibitions to 2026.12, and skills and tools: PRD and IA, user flows, Figma, Framer, Notion, Slack, Jira, GitHub, React, JavaScript, Python, PostgreSQL, MySQL, LLM, RAG, LangChain. Certifications: GAIQ, Industrial Engineer Information Processing (written), ITQ Excel grade A" width="100%" align="top"/>
 </p>
