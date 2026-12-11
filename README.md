@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/sheet-01.png" alt="1 소개: 백가연. 사용자가 겪는 어려움에서 기획을 시작하는 서비스 기획자 지망생입니다." width="100%" align="top"/>
+  <img src="./assets/sheet-01-v2.png" alt="1 소개: 백가연. 개발을 이해하고 사용자 경험을 설계하는 서비스 기획자 백가연입니다." width="100%" align="top"/>
   <img src="./assets/sheet-02.png" alt="2 일하는 순서: 문제 정의, 서비스 설계, 구현·검증" width="100%" align="top"/>
   <img src="./assets/sheet-03.png" alt="3 프로젝트 목록: 팀 프로젝트는 최신순, 개인 프로젝트는 그 아래. 행을 누르면 저장소로 이동합니다." width="100%" align="top"/>
   <a href="https://github.com/axioe/MEALFIT_DL_LLM"><img src="./assets/row-01.png" alt="MealFit: 냉장고 재고 기반 식단 추천 웹 서비스, 2026.11–12, 6인, PM" width="100%" align="top"/></a>
