@@ -13,7 +13,7 @@
   <img src="./assets/sheet-03b.png" alt="개인 프로젝트" width="100%" align="top"/>
   <a href="https://github.com/bgy030448/reelmate"><img src="./assets/row-05.png" alt="ReelMate: 협찬 릴스 초안 편집 도구, 개인 프로젝트" width="100%" align="top"/></a>
   <a href="https://github.com/bgy030448/crowdfunding-navigator"><img src="./assets/row-06.png" alt="모금나침반: 크라우드펀딩 목표 달성 가늠 서비스, 개인 프로젝트" width="100%" align="top"/></a>
-  <a href="https://github.com/bgy030448/ko-summary"><img src="./assets/row-07.png" alt="BriefLens: 뉴스·보도자료 요약 도구, 개인 프로젝트" width="100%" align="top"/></a>
+  <a href="https://github.com/bgy030448/ko-summary"><img src="./assets/row-07-v2.png" alt="BriefLens: 뉴스·보도자료 요약 도구, 개인 프로젝트" width="100%" align="top"/></a>
   <a href="mailto:bgy030448@naver.com"><img src="./assets/sheet-04.png" alt="4 연락: 메일 보내기, bgy030448@naver.com" width="100%" align="top"/></a>
   <a href="https://cotton-vein-6f3.notion.site/416807266361817a956ce199adb6c628"><img src="./assets/sheet-05.png" alt="5 포트폴리오: 노션 포트폴리오 보기" width="100%" align="top"/></a>
 </p>
